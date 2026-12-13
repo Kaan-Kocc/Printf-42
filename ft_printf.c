@@ -26,7 +26,7 @@ static int	check_specifier(const char specifier, va_list args)
 	else if (specifier == 'u')
 		len += ft_putunsigned(va_arg(args, unsigned int));
 	else if (specifier == 'x' || specifier == 'X')
-		len += ft_puthex(va_arg(args, unsigned long), specifier);
+		len += ft_puthex(va_arg(args, unsigned int), specifier);
 	else if (specifier == 'p')
 		len += ft_putptr(va_arg(args, void *));
 	else if (specifier == '%')
