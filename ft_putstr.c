@@ -14,7 +14,7 @@
 
 int	ft_putstr(char *str)
 {
-	int length;
+	int	length;
 
 	length = 0;
 	if (!str)
@@ -25,5 +25,5 @@ int	ft_putstr(char *str)
 		str++;
 		length++;
 	}
-	return(length);
+	return (length);
 }
